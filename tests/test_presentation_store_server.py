@@ -4,9 +4,9 @@ import json
 from pathlib import Path
 from dataclasses import replace
 
-from stroke_screening.presentation_core import TranscriptWord, VisionSample, analyze_session, compute_metrics
-from stroke_screening.presentation_server import _serialize_archive, create_app
-from stroke_screening.presentation_store import PresentationArchive, PresentationStore, StoredPresentation
+from presentcoach.presentation_core import TranscriptWord, VisionSample, analyze_session, compute_metrics
+from presentcoach.presentation_server import _serialize_archive, create_app
+from presentcoach.presentation_store import PresentationArchive, PresentationStore, StoredPresentation
 
 
 ROOT = Path(__file__).resolve().parents[1]

@@ -9,9 +9,9 @@ import json
 from pathlib import Path
 import sys
 
-from stroke_screening.presentation_ai import OllamaPresentationLLM
-from stroke_screening.presentation_coaching import general_coaching_hints
-from stroke_screening.presentation_core import PROHIBITED_FEEDBACK_TERMS, generate_feedback
+from presentcoach.presentation_ai import OllamaPresentationLLM
+from presentcoach.presentation_coaching import general_coaching_hints
+from presentcoach.presentation_core import PROHIBITED_FEEDBACK_TERMS, generate_feedback
 
 
 @dataclass(frozen=True)

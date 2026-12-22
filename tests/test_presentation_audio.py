@@ -1,6 +1,6 @@
 import numpy as np
 
-from stroke_screening.presentation_audio import audio_signal_metrics
+from presentcoach.presentation_audio import audio_signal_metrics
 
 
 def test_audio_signal_metrics_detects_silence_and_clipping():

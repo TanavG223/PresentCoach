@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-from stroke_screening.presentation_test_lab import (
+from presentcoach.presentation_test_lab import (
     test_lab_payload as build_test_lab_payload,
 )
 
