@@ -27,7 +27,7 @@ Then open `http://127.0.0.1:8765/` in the Codex browser. To run directly from
 source:
 
 ```bash
-.venv/bin/python -m stroke_screening.presentation_server
+.venv/bin/python -m presentcoach.presentation_server
 ```
 
 Requirements are Python 3.11, Node/npm for rebuilding the React bundle,
@@ -60,7 +60,7 @@ guardrails as a live recording. Files are limited to 512 MB and 30 minutes;
 the temporary video copy and decoded raw audio are discarded after analysis.
 
 The main public functions live in
-`src/stroke_screening/presentation_core.py`:
+`src/presentcoach/presentation_core.py`:
 
 1. `analyze_session(video_frames, audio)` creates a session record.
 2. `compute_metrics(session)` creates aggregates and notable moments.

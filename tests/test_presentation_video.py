@@ -2,8 +2,8 @@ from pathlib import Path
 
 import pytest
 
-from stroke_screening.presentation_video import LocalVideoAnalyzer, VideoImportError
-from stroke_screening.presentation_video_timing import frame_timestamp_seconds
+from presentcoach.presentation_video import LocalVideoAnalyzer, VideoImportError
+from presentcoach.presentation_video_timing import frame_timestamp_seconds
 
 
 class NeverTranscribe:
